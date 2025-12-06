@@ -1,0 +1,130 @@
+
+Apr 16, 2025 12:46:34.38 NEW SESSION
+Apr 16, 2025 12:46:34.38 [9468:22212:0416/124634.385:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Apr 16, 2025 12:46:34.75 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 16, 2025 12:46:34.80 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 16, 2025 12:47:02.14 [9468:22212:0416/124702.147:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Apr 16, 2025 12:47:56.42 [9468:22212:0416/124756.418:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Apr 16, 2025 12:49:22.53 [9468:22212:0416/124922.532:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Apr 16, 2025 12:52:06.88 [9468:22212:0416/125206.880:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Apr 16, 2025 12:57:41.95 [9468:22212:0416/125741.958:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+
+Apr 16, 2025 13:21:50.84 NEW SESSION
+Apr 16, 2025 13:21:50.84 [16136:17000:0416/132150.842:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Apr 16, 2025 13:21:50.91 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 16, 2025 13:21:50.92 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 16, 2025 13:22:10.99 [16136:17000:0416/132210.989:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Apr 16, 2025 13:23:09.82 [16136:17000:0416/132309.824:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+Apr 16, 2025 13:24:54.44 [16136:17000:0416/132454.440:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+
+May 03, 2025 19:25:12.35 NEW SESSION
+May 03, 2025 19:25:12.35 [1532:19040:0503/192512.352:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 03, 2025 19:25:12.77 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 03, 2025 19:25:12.80 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+May 03, 2025 19:25:36.01 [1532:19040:0503/192536.011:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 03, 2025 19:26:27.73 [1532:19040:0503/192627.730:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 03, 2025 19:28:10.75 [1532:19040:0503/192810.758:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+May 03, 2025 22:32:13.13 NEW SESSION
+May 03, 2025 22:32:13.13 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 03, 2025 22:32:13.13 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+May 03, 2025 22:32:13.17 [16036:23688:0503/223213.170:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 03, 2025 22:32:37.17 [16036:23688:0503/223237.172:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 03, 2025 22:33:24.29 [16036:23688:0503/223324.296:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 03, 2025 22:35:18.65 [16036:23688:0503/223518.659:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 03, 2025 22:38:17.81 [16036:23688:0503/223817.816:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+May 04, 2025 17:45:29.63 NEW SESSION
+May 04, 2025 17:45:29.63 [10820:16344:0504/174529.632:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 04, 2025 17:45:31.28 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 04, 2025 17:45:31.29 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+May 04, 2025 17:45:58.70 [10820:16344:0504/174558.700:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 04, 2025 17:46:49.90 [10820:16344:0504/174649.903:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 04, 2025 17:48:17.76 [10820:16344:0504/174817.760:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 04, 2025 17:52:05.39 [10820:16344:0504/175205.395:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 04, 2025 17:54:45.90 [10820:16344:0504/175445.894:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+May 04, 2025 17:58:44.48 [10820:16344:0504/175844.483:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+May 04, 2025 17:58:44.49 [10820:16344:0504/175844.496:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+
+May 06, 2025 12:55:36.29 NEW SESSION
+May 06, 2025 12:55:36.29 [23996:7648:0506/125536.286:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+May 06, 2025 12:55:36.81 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 06, 2025 12:55:36.82 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+May 06, 2025 12:56:02.20 [23996:7648:0506/125602.206:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+May 06, 2025 12:56:53.16 [23996:7648:0506/125653.161:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+May 06, 2025 12:58:40.90 [23996:7648:0506/125840.907:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+
+May 06, 2025 13:01:47.30 NEW SESSION
+May 06, 2025 13:01:47.30 [8684:10352:0506/130147.301:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+May 06, 2025 13:01:47.38 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 06, 2025 13:01:47.39 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+May 06, 2025 13:02:13.21 [8684:10352:0506/130213.210:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+May 06, 2025 13:03:00.78 [8684:10352:0506/130300.786:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+May 06, 2025 13:04:22.72 [8684:10352:0506/130422.727:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+May 06, 2025 13:07:08.66 [8684:10352:0506/130708.661:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+May 06, 2025 13:12:37.98 [8684:10352:0506/131237.984:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+May 06, 2025 13:15:24.02 [3612:10568:0506/131524.024:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+May 06, 2025 13:15:24.13 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 06, 2025 13:15:24.14 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+
+May 09, 2025 11:09:49.02 NEW SESSION
+May 09, 2025 11:09:49.02 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 09, 2025 11:09:49.02 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+May 09, 2025 11:09:49.16 [872:18408:0509/110949.162:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+May 09, 2025 11:21:10.10 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 09, 2025 11:21:10.11 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+May 09, 2025 11:21:10.13 [3932:27256:0509/112110.130:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+May 09, 2025 11:21:34.55 [3932:27256:0509/112134.555:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+May 09, 2025 11:22:33.69 [3932:27256:0509/112233.697:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+May 09, 2025 11:24:12.80 [3932:27256:0509/112412.809:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+May 09, 2025 11:27:40.22 [3932:27256:0509/112740.228:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+May 09, 2025 11:46:46.44 [3932:2396:0509/114646.439:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:725] Message 0 rejected by interface blink.mojom.WidgetHost
+May 09, 2025 11:46:57.40 [3932:2396:0509/114657.400:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:725] Message 0 rejected by interface blink.mojom.WidgetHost
+
+May 30, 2025 23:45:52.64 NEW SESSION
+May 30, 2025 23:45:52.64 [16436:2492:0530/234552.644:ERROR:chrome\browser\policy\cloud\fm_registration_token_uploader.cc:179] Client is missing for kUser scope
+May 30, 2025 23:45:52.72 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 30, 2025 23:45:52.73 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+May 30, 2025 23:45:52.84 [16436:24664:0530/234552.846:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+
+May 31, 2025 12:44:52.42 NEW SESSION
+May 31, 2025 12:44:52.42 [10724:16572:0531/124452.422:ERROR:chrome\browser\policy\cloud\fm_registration_token_uploader.cc:179] Client is missing for kUser scope
+May 31, 2025 12:44:52.42 [10724:4440:0531/124452.424:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+May 31, 2025 12:44:53.95 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 31, 2025 12:44:53.96 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+May 31, 2025 12:45:18.68 [10724:4440:0531/124518.684:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+May 31, 2025 12:46:15.45 [10724:4440:0531/124615.459:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+May 31, 2025 12:48:13.46 [10724:4440:0531/124813.464:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+May 31, 2025 12:51:54.50 [10724:4440:0531/125154.506:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+May 31, 2025 12:59:47.94 [10724:4440:0531/125947.943:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+
+May 31, 2025 13:01:21.95 NEW SESSION
+May 31, 2025 13:01:21.95 [17504:3092:0531/130121.950:ERROR:chrome\browser\policy\cloud\fm_registration_token_uploader.cc:179] Client is missing for kUser scope
+May 31, 2025 13:01:21.95 [17504:28148:0531/130121.952:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+May 31, 2025 13:01:22.05 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 31, 2025 13:01:22.06 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+May 31, 2025 13:01:48.09 [17504:28148:0531/130148.091:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+
+May 31, 2025 13:04:03.95 NEW SESSION
+May 31, 2025 13:04:03.95 [17344:13760:0531/130403.947:ERROR:chrome\browser\policy\cloud\fm_registration_token_uploader.cc:179] Client is missing for kUser scope
+May 31, 2025 13:04:03.95 [17344:25980:0531/130403.949:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+May 31, 2025 13:04:04.01 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 31, 2025 13:04:04.02 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+May 31, 2025 13:04:29.00 [17344:25980:0531/130429.007:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+May 31, 2025 13:05:13.34 [17344:25980:0531/130513.347:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+
+May 31, 2025 15:04:55.76 NEW SESSION
+May 31, 2025 15:04:55.76 [19592:3472:0531/150455.766:ERROR:chrome\browser\policy\cloud\fm_registration_token_uploader.cc:179] Client is missing for kUser scope
+May 31, 2025 15:04:55.77 [19592:7360:0531/150455.768:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+May 31, 2025 15:04:57.31 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 31, 2025 15:04:57.35 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+May 31, 2025 15:05:20.03 [19592:7360:0531/150520.031:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+May 31, 2025 15:06:01.45 [19592:7360:0531/150601.452:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+May 31, 2025 15:07:25.25 [19592:7360:0531/150725.249:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+May 31, 2025 15:23:15.89 [19592:7360:0531/152315.894:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Jun 01, 2025 24:11:54.18 [19592:7360:0601/001154.182:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -7
+Jun 01, 2025 24:11:54.20 [19592:7360:0601/001154.200:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Jun 01, 2025 24:11:57.90 [19592:7360:0601/001157.906:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Jun 01, 2025 20:25:33.31 [19592:3472:0601/202533.319:ERROR:chrome\browser\policy\cloud\fm_registration_token_uploader.cc:179] Client is missing for kUser scope
+Jun 01, 2025 20:25:35.15 [19592:3472:0601/202535.152:ERROR:extensions\browser\events\event_ack_data.cc:72] StartExternalRequest failed: 2
+Jun 01, 2025 20:25:38.90 [19592:7360:0601/202538.907:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
